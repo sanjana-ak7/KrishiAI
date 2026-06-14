@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Krishi AI — Farm Intelligence Platform</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="css/style.css"/>
+</head>
+<body>
+
+<header class="hdr">
+  <div class="hdr-logo">
+    <div class="hdr-mark">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z" fill="#fff"/></svg>
+    </div>
+    <div>
+      <div class="hdr-name">Krishi AI</div>
+      <div class="hdr-sub">Full-Season Farm Intelligence</div>
+    </div>
+  </div>
+  <div class="hdr-badge">1M1B · IBM SkillsBuild · AICTE</div>
+</header>
+
+<nav class="nav">
+  <button class="nb on" onclick="go('home',this)">Home</button>
+  <button class="nb" onclick="go('soil',this)">Soil Health</button>
+  <button class="nb" onclick="go('plan',this)">Weekly Planner</button>
+  <button class="nb" onclick="go('dis',this)">Disease Check</button>
+  <button class="nb" onclick="go('pest',this)">Pesticide</button>
+  <button class="nb" onclick="go('harv',this)">Post-Harvest</button>
+</nav>
+
+<main class="main">
+
+<!-- HOME -->
+<div id="mod-home" class="mod on">
+  <div class="hero">
+    <h2>Smart farming advice<br/>for every Indian farmer</h2>
+    <p>Five tools in one place — soil health, crop planning, disease diagnosis, pesticide safety, and post-harvest guidance. Works offline. No login needed.</p>
+    <div class="sdgr">
+      <span class="sdgp">SDG 2 · Zero Hunger</span>
+      <span class="sdgp">SDG 3 · Good Health</span>
+      <span class="sdgp">SDG 12 · Responsible Consumption</span>
+      <span class="sdgp">SDG 15 · Life on Land</span>
+    </div>
+  </div>
+  <div class="mg">
+    <div class="mc" onclick="go('soil',document.querySelectorAll('.nb')[1])">
+      <div class="mci" style="background:#fdf6ec"><svg viewBox="0 0 24 24" fill="none" stroke="#92400e" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg></div>
+      <div><div class="mct">Soil Health</div><div class="mcd">Understand your soil test report and get a fertiliser plan</div></div>
+    </div>
+    <div class="mc" onclick="go('plan',document.querySelectorAll('.nb')[2])">
+      <div class="mci" style="background:#f0faf1"><svg viewBox="0 0 24 24" fill="none" stroke="#166534" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+      <div><div class="mct">Weekly Planner</div><div class="mcd">Day-by-day action plan for your crop this week</div></div>
+    </div>
+    <div class="mc" onclick="go('dis',document.querySelectorAll('.nb')[3])">
+      <div class="mci" style="background:#eff6ff"><svg viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2"><path d="M9 3H5a2 2 0 00-2 2v4m6-6h10a2 2 0 012 2v4M9 3v18m0 0h10a2 2 0 002-2v-4M9 21H5a2 2 0 01-2-2v-4m0 0h18"/></svg></div>
+      <div><div class="mct">Disease Check</div><div class="mcd">Describe symptoms and get diagnosis and treatment</div></div>
+    </div>
+    <div class="mc" onclick="go('pest',document.querySelectorAll('.nb')[4])">
+      <div class="mci" style="background:#fef2f2"><svg viewBox="0 0 24 24" fill="none" stroke="#b91c1c" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+      <div><div class="mct">Pesticide Check</div><div class="mcd">Log what you sprayed and check for overuse or bans</div></div>
+    </div>
+    <div class="mc" onclick="go('harv',document.querySelectorAll('.nb')[5])">
+      <div class="mci" style="background:#fffbeb"><svg viewBox="0 0 24 24" fill="none" stroke="#92400e" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8zM1 16h15M5.5 21a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM18.5 21a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/></svg></div>
+      <div><div class="mct">Post-Harvest</div><div class="mcd">Know your spoilage risk and the best time to sell</div></div>
+    </div>
+    <div class="mc" style="cursor:default">
+      <div class="mci" style="background:#f5f0ff"><svg viewBox="0 0 24 24" fill="none" stroke="#6d28d9" stroke-width="2"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+      <div><div class="mct">4 Languages</div><div class="mcd">Hindi · Kannada · Tamil · English</div></div>
+    </div>
+  </div>
+  <div class="ic">
+    <div class="ic-t">Works fully offline · No API key required · No data collected</div>
+    <div class="ic-b">All advice is based on ICAR, FAO, NHB, and CIB government guidelines. This tool supports your local agronomist — it does not replace them.</div>
+  </div>
+</div>
+
+<!-- SOIL -->
+<div id="mod-soil" class="mod">
+  <div class="card">
+    <div class="ch">
+      <div class="ci" style="background:#fdf6ec"><svg viewBox="0 0 24 24" fill="none" stroke="#92400e" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div>
+      <div><div class="ct">Soil Health Analyser</div><div class="cs">Enter your soil test numbers. Get plain-language advice on which crops to grow, how much fertiliser to use, and how to improve your soil over time.</div></div>
+    </div>
+    <div class="lrow" id="sl-l">
+      <div class="lc on" onclick="pl(this,'sl-l')">English</div>
+      <div class="lc" onclick="pl(this,'sl-l')">Hindi</div>
+      <div class="lc" onclick="pl(this,'sl-l')">Kannada</div>
+      <div class="lc" onclick="pl(this,'sl-l')">Tamil</div>
+    </div>
+    <div class="g3">
+      <div class="fg"><label>pH</label><input type="number" id="s-ph" placeholder="e.g. 7.2" step="0.1" min="0" max="14"/></div>
+      <div class="fg"><label>Nitrogen (kg/ha)</label><input type="number" id="s-n" placeholder="e.g. 180"/></div>
+      <div class="fg"><label>Phosphorus (kg/ha)</label><input type="number" id="s-p" placeholder="e.g. 22"/></div>
+      <div class="fg"><label>Potassium (kg/ha)</label><input type="number" id="s-k" placeholder="e.g. 280"/></div>
+      <div class="fg"><label>Organic Matter (%)</label><input type="number" id="s-om" placeholder="e.g. 0.8" step="0.1"/></div>
+      <div class="fg"><label>EC (dS/m)</label><input type="number" id="s-ec" placeholder="e.g. 0.4" step="0.1"/></div>
+    </div>
+    <div class="g1"><div class="fg"><label>State</label>
+      <select id="s-reg">
+        <option>Karnataka</option><option>Maharashtra</option><option>Punjab</option>
+        <option>Uttar Pradesh</option><option>Tamil Nadu</option><option>Andhra Pradesh</option>
+        <option>Madhya Pradesh</option><option>Rajasthan</option><option>Gujarat</option>
+        <option>West Bengal</option><option>Bihar</option><option>Haryana</option>
+      </select>
+    </div></div>
+    <button class="btn" onclick="doSoil()">Analyse My Soil</button>
+    <div class="rw" id="sr"></div>
+  </div>
+</div>
+
+<!-- PLANNER -->
+<div id="mod-plan" class="mod">
+  <div class="card">
+    <div class="ch">
+      <div class="ci" style="background:#f0faf1"><svg viewBox="0 0 24 24" fill="none" stroke="#166534" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+      <div><div class="ct">Smart Weekly Planner</div><div class="cs">Enter your crop and its current growth stage. Get a practical day-by-day plan for this week — irrigation, fertiliser, pest scouting, and market watch.</div></div>
+    </div>
+    <div class="lrow" id="pl-l">
+      <div class="lc on" onclick="pl(this,'pl-l')">English</div>
+      <div class="lc" onclick="pl(this,'pl-l')">Hindi</div>
+      <div class="lc" onclick="pl(this,'pl-l')">Kannada</div>
+      <div class="lc" onclick="pl(this,'pl-l')">Tamil</div>
+    </div>
+    <div class="g2">
+      <div class="fg"><label>Crop</label>
+        <select id="p-crop"><option>Tomato</option><option>Rice</option><option>Wheat</option><option>Maize</option><option>Soybean</option><option>Cotton</option><option>Potato</option><option>Onion</option><option>Groundnut</option><option>Chilli</option></select>
+      </div>
+      <div class="fg"><label>Growth Stage</label>
+        <select id="p-stg"><option>Seed / Pre-sowing</option><option>Germination (0-2 weeks)</option><option>Vegetative (3-6 weeks)</option><option>Flowering</option><option>Fruiting / Grain filling</option><option>Maturity / Pre-harvest</option></select>
+      </div>
+    </div>
+    <div class="g2">
+      <div class="fg"><label>Location</label><input type="text" id="p-loc" placeholder="e.g. Nashik, Mysuru"/></div>
+      <div class="fg"><label>Season</label>
+        <select id="p-sea"><option>Kharif (Jun-Oct)</option><option>Rabi (Oct-Mar)</option><option>Zaid (Mar-Jun)</option></select>
+      </div>
+    </div>
+    <div class="g1"><div class="fg"><label>Current concern (optional)</label><input type="text" id="p-con" placeholder="e.g. yellowing leaves, waterlogging"/></div></div>
+    <button class="btn" onclick="doPlan()">Generate My Week Plan</button>
+    <div class="rw" id="pr"></div>
+  </div>
+</div>
+
+<!-- DISEASE -->
+<div id="mod-dis" class="mod">
+  <div class="card">
+    <div class="ch">
+      <div class="ci" style="background:#eff6ff"><svg viewBox="0 0 24 24" fill="none" stroke="#1e40af" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35M11 8v6M8 11h6"/></svg></div>
+      <div><div class="ct">Crop Disease Detector</div><div class="cs">Describe what you see — spots, colour changes, wilting, texture. The system matches your symptoms against an ICAR and FAO disease database and gives a diagnosis with treatment steps.</div></div>
+    </div>
+    <div class="lrow" id="di-l">
+      <div class="lc on" onclick="pl(this,'di-l')">English</div>
+      <div class="lc" onclick="pl(this,'di-l')">Hindi</div>
+      <div class="lc" onclick="pl(this,'di-l')">Kannada</div>
+      <div class="lc" onclick="pl(this,'di-l')">Tamil</div>
+    </div>
+    <div class="g2">
+      <div class="fg"><label>Crop</label>
+        <select id="d-crop"><option>Tomato</option><option>Rice</option><option>Wheat</option><option>Maize</option><option>Potato</option><option>Cotton</option><option>Chilli</option><option>Brinjal</option><option>Onion</option><option>Groundnut</option></select>
+      </div>
+      <div class="fg"><label>Part Affected</label>
+        <select id="d-prt"><option>Leaves</option><option>Stem</option><option>Roots</option><option>Fruits / Grains</option><option>Whole plant</option></select>
+      </div>
+    </div>
+    <div class="g1"><div class="fg"><label>Describe symptoms in detail</label>
+      <textarea id="d-sym" placeholder="e.g. Yellow-brown spots with dark borders on lower leaves, slight white powder on the surface, leaves curling downward..."></textarea>
+    </div></div>
+    <div class="g2">
+      <div class="fg"><label>How long has this been visible?</label>
+        <select id="d-dur"><option>1-2 days</option><option>About a week</option><option>2-3 weeks</option><option>Over a month</option></select>
+      </div>
+      <div class="fg"><label>Recent weather</label>
+        <select id="d-wx"><option>Hot and dry</option><option>Hot and humid</option><option>Cool and wet</option><option>Heavy rains</option><option>Normal</option></select>
+      </div>
+    </div>
+    <button class="btn" onclick="doDis()">Diagnose My Crop</button>
+    <div class="rw" id="dr"></div>
+  </div>
+</div>
+
+<!-- PESTICIDE -->
+<div id="mod-pest" class="mod">
+  <div class="card">
+    <div class="ch">
+      <div class="ci" style="background:#fef2f2"><svg viewBox="0 0 24 24" fill="none" stroke="#b91c1c" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 001.71 3h16.94a2 2 0 001.71-3L13.71 3.86a2 2 0 00-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div>
+      <div><div class="ct">Pesticide Overuse Warning</div><div class="cs">Log every chemical you have sprayed this season. The system will flag anything banned, overused, or applied at a dangerous dose, and suggest safer alternatives.</div></div>
+    </div>
+    <div class="lrow" id="pe-l">
+      <div class="lc on" onclick="pl(this,'pe-l')">English</div>
+      <div class="lc" onclick="pl(this,'pe-l')">Hindi</div>
+      <div class="lc" onclick="pl(this,'pe-l')">Kannada</div>
+      <div class="lc" onclick="pl(this,'pe-l')">Tamil</div>
+    </div>
+    <div class="g2">
+      <div class="fg"><label>Crop</label>
+        <select id="pe-c"><option>Tomato</option><option>Rice</option><option>Cotton</option><option>Wheat</option><option>Chilli</option><option>Maize</option><option>Groundnut</option></select>
+      </div>
+      <div class="fg"><label>Season length (weeks)</label><input type="number" id="pe-w" placeholder="e.g. 14" min="1" max="52"/></div>
+    </div>
+    <span class="slabel">Spray log</span>
+    <div class="slog" id="slog">
+      <div class="srow">
+        <input type="text" placeholder="Chemical name (e.g. Chlorpyrifos)"/>
+        <input type="number" placeholder="ml/L" min="0" step="0.1"/>
+        <input type="number" placeholder="Times used" min="0"/>
+        <button class="delbtn" onclick="delR(this)">x</button>
+      </div>
+    </div>
+    <button class="addbtn" onclick="addR()">+ Add chemical</button>
+    <button class="btn" onclick="doPest()">Check My Spray Log</button>
+    <div class="rw" id="per"></div>
+  </div>
+</div>
+
+<!-- HARVEST -->
+<div id="mod-harv" class="mod">
+  <div class="card">
+    <div class="ch">
+      <div class="ci" style="background:#fffbeb"><svg viewBox="0 0 24 24" fill="none" stroke="#92400e" stroke-width="2"><rect x="1" y="3" width="15" height="13" rx="1"/><path d="M16 8h4l3 3v5h-7V8zM1 16h15M5.5 21a1.5 1.5 0 100-3 1.5 1.5 0 000 3zM18.5 21a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/></svg></div>
+      <div><div class="ct">Post-Harvest Loss Predictor</div><div class="cs">India loses 40% of produce after harvest. Enter your storage and transport conditions. The system estimates your spoilage risk and tells you the best day to sell.</div></div>
+    </div>
+    <div class="lrow" id="hv-l">
+      <div class="lc on" onclick="pl(this,'hv-l')">English</div>
+      <div class="lc" onclick="pl(this,'hv-l')">Hindi</div>
+      <div class="lc" onclick="pl(this,'hv-l')">Kannada</div>
+      <div class="lc" onclick="pl(this,'hv-l')">Tamil</div>
+    </div>
+    <div class="g2">
+      <div class="fg"><label>Produce</label>
+        <select id="h-c"><option>Tomato</option><option>Potato</option><option>Onion</option><option>Mango</option><option>Banana</option><option>Rice (paddy)</option><option>Wheat</option><option>Maize</option><option>Chilli</option><option>Grapes</option></select>
+      </div>
+      <div class="fg"><label>Quantity (quintals)</label><input type="number" id="h-q" placeholder="e.g. 20" min="1"/></div>
+    </div>
+    <div class="sg">
+      <div class="sr"><span class="sl">Storage temperature (C)</span><input type="range" id="h-t" min="5" max="45" value="30" oninput="sv('h-tv',this.value+'C',this)"/><span class="sv" id="h-tv">30C</span></div>
+      <div class="sr"><span class="sl">Humidity (%)</span><input type="range" id="h-h" min="20" max="100" value="65" oninput="sv('h-hv',this.value+'%',this)"/><span class="sv" id="h-hv">65%</span></div>
+      <div class="sr"><span class="sl">Distance to mandi (km)</span><input type="range" id="h-d" min="5" max="300" value="50" step="5" oninput="sv('h-dv',this.value+' km',this)"/><span class="sv" id="h-dv">50 km</span></div>
+    </div>
+    <div class="g2">
+      <div class="fg"><label>Storage type</label>
+        <select id="h-s"><option>Open ground / field</option><option>Jute sacks in shed</option><option>Ventilated warehouse</option><option>Cold storage</option><option>Plastic crates</option></select>
+      </div>
+      <div class="fg"><label>Transport vehicle</label>
+        <select id="h-tr"><option>Open tractor-trolley</option><option>Covered truck</option><option>Refrigerated van</option><option>Local auto/tempo</option></select>
+      </div>
+    </div>
+    <button class="btn" onclick="doHarv()">Predict My Risk</button>
+    <div class="rw" id="hr"></div>
+  </div>
+</div>
+
+</main>
+
+<script src="js/app.js"></script>
+</body>
+</html>
